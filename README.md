@@ -4,3 +4,5 @@ Implementar el asistente virtual con la herramienta elegida. Cargar en ella el f
 Comprobar que el asistente pueda responder a preguntas de forma coherente.
 Invitar a personas que representen al público objetivo a interactuar con el asistente y recibir feedback sobre su uso. 
 Ajustar el asistente según los comentarios recibidos.
+
+presentación: https://canva.link/e949wqbmhtujz79
